@@ -1,0 +1,1 @@
+export const WP_API_URL = process.env.WP_API_URL!;
